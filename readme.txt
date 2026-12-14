@@ -2,13 +2,13 @@
 Contributors: mastertutoriales
 Tags: telegram, channel, autopost, whatsapp, social
 Requires at least: 6.0
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 7.4
 Stable tag: 1.0.0
 License: GPL-3.0-or-later
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
 
-Posts every new article to a Telegram channel as soon as it is published, and prepares the text for a WhatsApp channel, ready to copy. The bot token is stored encrypted and never shown.
+Posts every new article to a Telegram channel and prepares the text for a WhatsApp channel. The bot token is stored encrypted.
 
 == Description ==
 

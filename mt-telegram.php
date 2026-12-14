@@ -606,7 +606,7 @@ add_action(
 add_action(
 	'admin_post_mt_tg_enviar_ahora',
 	function () {
-		$post_id = isset( $_GET['post'] ) ? absint( $_GET['post'] ) : 0;
+		$post_id = isset( $_GET['post'] ) ? absint( $_GET['post'] ) : 0; // phpcs:ignore WordPress.Security.NonceVerification.Recommended -- La acción del nonce incluye el ID: se comprueba en la línea siguiente.
 		check_admin_referer( 'mt_tg_enviar_ahora_' . $post_id );
 		if ( ! $post_id || ! current_user_can( 'edit_post', $post_id ) || ! current_user_can( 'publish_posts' ) ) {
 			wp_die( 'No autorizado', 403 );

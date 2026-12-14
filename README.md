@@ -1,7 +1,7 @@
 # MT Telegram
 
 [![Licencia: GPL v3 o posterior](https://img.shields.io/github/license/MasterTutoriales/mt-telegram)](LICENSE)
-[![WordPress 6.0+, probado hasta 7.1](https://img.shields.io/badge/WordPress-6.0%2B%20%C2%B7%20probado%207.1-21759B?logo=wordpress&logoColor=white)](https://wordpress.org/download/)
+[![WordPress 6.0+, probado hasta 7.2](https://img.shields.io/badge/WordPress-6.0%2B%20%C2%B7%20probado%207.2-21759B?logo=wordpress&logoColor=white)](https://wordpress.org/download/)
 [![PHP 7.4+](https://img.shields.io/badge/PHP-7.4%2B-777BB4?logo=php&logoColor=white)](https://www.php.net/supported-versions.php)
 [![Semgrep: análisis en cada commit](https://img.shields.io/badge/Semgrep-an%C3%A1lisis%20en%20cada%20commit-2D9C6F?logo=semgrep&logoColor=white)](https://semgrep.dev/)
 [![Último cambio](https://img.shields.io/github/last-commit/MasterTutoriales/mt-telegram)](https://github.com/MasterTutoriales/mt-telegram/commits/main)
